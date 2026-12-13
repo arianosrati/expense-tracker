@@ -1,5 +1,10 @@
 # Expense Tracker
 
+[![Python CI](https://github.com/arianosrati/expense-tracker/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/arianosrati/expense-tracker/actions/workflows/tests.yml)
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+![Tests](https://img.shields.io/badge/Unit%20Tests-23-blue)
+
 [English](README.md)
 
 برنامه مدیریت هزینه‌های شخصی در ترمینال که در دو مرحله توسعه داده شده است. در نسخه اول تمرکز روی منطق برنامه و توابع است و در نسخه دوم، ذخیره اطلاعات و ساختار کد توسعه پیدا کرده‌اند.
