@@ -1,0 +1,44 @@
+name: Python CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    name: Python ${{ matrix.python-version }} on ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python-version: ["3.10", "3.14"]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Check Python syntax
+        run: python -m compileall -q expense_tracker_v1 expense_tracker_v2
+
+      - name: Smoke test V1
+        run: python -c "import subprocess, sys; subprocess.run([sys.executable, 'expense_tracker_v1/main.py'], input='0\n', text=True, check=True)"
+
+      - name: Run V2 unit tests
+        working-directory: expense_tracker_v2
+        run: python -m unittest discover -s tests -v
