@@ -16,6 +16,33 @@
 | ۱ | [Expense Tracker V1](expense_tracker_v1/README.fa.md) | ثبت، نمایش، جست‌وجو، حذف و محاسبه هزینه‌ها با توابع و ساختارهای داده |
 | ۲ | [Expense Tracker V2](expense_tracker_v2/README.fa.md) | نسخه شیءگرا با ذخیره‌سازی JSON، ویرایش، گزارش‌گیری و مدیریت خطا |
 
+## تصاویر پروژه
+
+### نسخه اول
+
+![نمای کلی نسخه اول](assets/screenshots/v1-overview.png)
+
+### نسخه دوم
+
+![نمای کلی نسخه دوم](assets/screenshots/v2-overview.png)
+
+<details>
+<summary>گزارش دسته‌بندی، گزارش ماهانه و تست‌های خودکار</summary>
+
+### گزارش دسته‌بندی
+
+![گزارش دسته‌بندی](assets/screenshots/v2-category-report.png)
+
+### گزارش ماهانه
+
+![گزارش ماهانه](assets/screenshots/v2-monthly-report.png)
+
+### تست‌های خودکار
+
+![تست‌های خودکار](assets/screenshots/automated-tests.png)
+
+</details>
+
 ## اجرا
 
 پایتون ۳.۱۰ یا جدیدتر کافی است. هر نسخه مستقل اجرا می‌شود و به کتابخانه خارجی نیاز ندارد.

@@ -16,6 +16,33 @@ A command-line application for managing personal expenses in Python. The project
 | 1 | [V1](expense_tracker_v1/) | Add, list, search, delete, filter and total expenses using lists, dictionaries and functions. |
 | 2 | [V2](expense_tracker_v2/) | Adds editing, dates, JSON persistence, category and monthly reports, error handling and automated tests. |
 
+## Screenshots
+
+### Expense Tracker V1
+
+![Expense Tracker V1 overview](assets/screenshots/v1-overview.png)
+
+### Expense Tracker V2
+
+![Expense Tracker V2 overview](assets/screenshots/v2-overview.png)
+
+<details>
+<summary>Category report, monthly report and automated tests</summary>
+
+### Category report
+
+![Category report](assets/screenshots/v2-category-report.png)
+
+### Monthly report
+
+![Monthly report](assets/screenshots/v2-monthly-report.png)
+
+### Automated tests
+
+![Automated tests](assets/screenshots/automated-tests.png)
+
+</details>
+
 ## Getting started
 
 Python 3.10+ is recommended for both versions and required for V2. No third-party dependencies are needed.
